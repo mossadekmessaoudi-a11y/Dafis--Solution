@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متجر كاميرات المراقبة</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>كاميرات المراقبة للبيع</h1>
+      <p>اختر الكاميرا المناسبة واحجزها الآن</p>
+    </header>
+
+    <!-- أزرار التصفية بالـ JavaScript -->
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterProducts('all')">
+        الكل
+      </button>
+      <button class="filter-btn" onclick="filterProducts('outdoor')">
+        خارجية
+      </button>
+      <button class="filter-btn" onclick="filterProducts('indoor')">
+        داخلية
+      </button>
+    </div>
+
+    <main class="products-grid" id="productsGrid">
+      <!-- المنتوج الأول -->
+      < class="card outdoor">
+        <img src="https://via.placeholder.com/300x200" alt="كاميرا خارجية" />
+        <h3>كاميرا مراقبة خارجية HD</h3>
+        <p class="desc">رؤية ليلية عالية الدقة، مقاومة للماء والحرارة.</p>
+        <p class="price">السعر: 8500 د.ج</p>
+        <button class="btn-call" onclick="contactSeller('كاميرا خارجية HD')">
+          اتصل بنا: 0553142503
+        </button>
+      </div>
+      <!-- المنتوج الثاني -->
+      <div class="card indoor">
+        <img src="https://via.placeholder.com/300x200" alt="كاميرا داخلية" />
+        <h3>كاميرا داخلية Wi-Fi 360°</h3>
+        <p class="desc">دوران كامل 360 درجة، صوت واستماع، ربط بالهاتف.</p>
+        <p class="price">السعر: 6200 د.ج</p>
+        <button
+          class="btn-call"
+          onclick="contactSeller('كاميرا داخلية Wi-Fi 360°')"
+        >
+          اتصل بنا: 0553142503
+        </button>
+        <!--المنتوج الثالث -->
+        <div class="card outdoor">
+    <!-- مسار الصورة المسجلة في نفس المجلد -->
+    <img src="dahua.jpg" alt="Dahua Bullet 5MP">
+    
+    <h3>كاميرا Dahua Bullet 5MP (Starlight / PoE)</h3>
+    <p class="desc">دقة 5MP، تقنية Starlight للرؤية الليلية الملونة، ذكاء اصطناعي AI، وتدعم PoE.</p>
+    <p class="price">السعر: 11500 د.ج</p>
+    <button class="btn-call" onclick="contactSeller('Dahua Bullet 5MP')">اتصل بنا: 0553142503</button>
+</div>
+      </div>
+    </main>
+
+    <footer>
+      <p>لطلب أي منتج اتصل بنا على الرقم: <strong>0553142503</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

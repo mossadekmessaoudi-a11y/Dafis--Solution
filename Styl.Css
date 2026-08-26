@@ -1,0 +1,23 @@
+.filter-buttons {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 2px solid #1a252f;
+  background-color: white;
+  color: #1a252f;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #1a252f;
+  color: white;
+}
